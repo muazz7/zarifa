@@ -51,7 +51,7 @@ export const About = () => {
                         <img
                             src={profileImg}
                             alt="Zarifa Jahan Mysha"
-                            className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500"
+                            className="w-full h-full object-cover md:grayscale md:hover:grayscale-0 transition-all duration-500"
                         />
                     </div>
 
